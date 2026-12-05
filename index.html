@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Wilfred Mutuma | Smartex All Access Infrastructure</title>
+  <title>Wilfred Mutuma | Smartex All Access</title>
   <style>
     * { box-sizing: border-box; }
     body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 900px; margin: 0 auto; padding: 20px; background: #f1f5f9; color: #1e293b; }
@@ -26,8 +26,8 @@
     .btn-dark { background: #0f172a; }
     .btn-dark:hover { background: #334155; }
     form { display: grid; gap: 12px; margin-top: 15px; }
-    input, textarea { width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-family: inherit; font-size: 1rem; }
-    input:focus, textarea:focus { outline: none; border-color: #2563eb; }
+    input, select, textarea { width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-family: inherit; font-size: 1rem; background: #fff; }
+    input:focus, select:focus, textarea:focus { outline: none; border-color: #2563eb; }
     footer { text-align: center; color: #64748b; font-size: 0.9rem; margin-top: 30px; }
   </style>
 </head>
@@ -35,53 +35,53 @@
 
   <header>
     <h1>Wilfred Mutuma</h1>
-    <p class="role">Security and Power Systems Specialist &amp; Web Developer</p>
-    <div class="company">Founder, Smartex All Access Infrastructure</div>
+    <p class="role">Security &amp; Power Specialist | Web Developer</p>
+    <div class="company">Founder, Smartex All Access</div>
   </header>
 
   <main>
     <section>
       <h2>About Me</h2>
-      <p>I am an Electrical Engineer and Security &amp; Power Systems Specialist with hands-on experience in technical installations, repairs, maintenance, consultation, and equipment supplies.</p>
-      <p>I am also building modern web applications using React, JavaScript, HTML, CSS, Git, and GitHub.</p>
+      <p>I am an Electrical Engineer specializing in technical installations, system repairs, maintenance, consultations, and equipment supplies.</p>
+      <p>I also build modern web applications using React, JavaScript, HTML, CSS, Git, and GitHub.</p>
     </section>
 
     <section>
       <h2>Technical Skills &amp; Services</h2>
       <ul class="grid">
         <li>Electrical Engineering</li>
-        <li>CCTV Camera Installation</li>
+        <li>CCTV Installations</li>
         <li>Access Control</li>
-        <li>Burglar Alarm Systems</li>
+        <li>Burglar Alarms</li>
         <li>Electric Fencing</li>
-        <li>GSM / VHF Transmission</li>
-        <li>Solar Systems</li>
-        <li>Power Backup Systems</li>
+        <li>GSM &amp; VHF Systems</li>
+        <li>Solar Solutions</li>
+        <li>Power Backup</li>
         <li>Web Development</li>
       </ul>
     </section>
 
     <section>
-      <h2>Featured Software Project</h2>
+      <h2>Featured Project</h2>
       <div class="project-card">
-        <h3>CommunityHub — React Web Application</h3>
-        <div class="project-meta">Assistant Team Lead &bull; IYF Weekend Academy (Season 12)</div>
-        <p>A responsive React community platform featuring post creation, API data fetching, custom React hooks, React Router navigation, and persistent local storage.</p>
-        <a class="btn btn-dark" href="https://github.com" target="_blank">View Source Code (GitHub)</a>
-        <a class="btn" href="https://vercel.app" target="_blank">Live App Demo</a>
+        <h3>CommunityHub App</h3>
+        <div class="project-meta">Assistant Lead &bull; IYF Academy</div>
+        <p>A responsive React community platform built with post creation, API integration, custom hooks, routing, and local storage.</p>
+        <a class="btn btn-dark" href="https://github.com" target="_blank">GitHub Code</a>
+        <a class="btn" href="https://vercel.app" target="_blank">Live Demo</a>
       </div>
     </section>
 
     <section>
       <h2>Nairobi Service Areas</h2>
-      <p>Providing on-site installations, system audits, and maintenance across Nairobi and surrounding areas:</p>
+      <p>On-site installations, audits, and maintenance across Nairobi:</p>
       <ul class="tags">
         <li>Nairobi CBD</li>
-        <li>Thika Road (Githurai, Roysambu, Kasarani, Ruiru)</li>
+        <li>Thika Road Corridor</li>
         <li>Westlands &amp; Parklands</li>
         <li>Kilimani &amp; Kileleshwa</li>
         <li>Karen &amp; Lang'ata</li>
-        <li>Industrial Area &amp; Mombasa Road</li>
+        <li>Mombasa Road &amp; Industrial Area</li>
         <li>Kiambu Road</li>
         <li>Eastlands</li>
       </ul>
@@ -89,25 +89,42 @@
 
     <section>
       <h2>Contact &amp; Inquiries</h2>
-      <p>Send a message directly below for site surveys, security installations, power backup systems, or web projects:</p>
-      <span class="whatsapp-badge">WhatsApp: Security and Power Systems Specialist</span>
+      <p>Select a service and send a message for site surveys, quotes, or web projects:</p>
+      <span class="whatsapp-badge">WhatsApp: Security &amp; Power Specialist</span>
 
       <form action="https://formsubmit.co" method="POST">
-        <input type="hidden" name="_subject" value="New Inquiry - Smartex All Access Website">
+        <input type="hidden" name="_subject" value="New Website Inquiry">
+        <input type="hidden" name="_next" value="https://github.io">
+        
         <input type="text" name="name" placeholder="Your Name or Company" required>
         <input type="email" name="email" placeholder="Your Email Address" required>
-        <textarea name="message" rows="4" placeholder="How can I help you? (e.g., CCTV installation, solar backup, web development)" required></textarea>
+        
+        <select name="service" required>
+          <option value="" disabled selected>-- Select Service Needed --</option>
+          <option value="Electrical Engineering">Electrical Engineering</option>
+          <option value="CCTV Installation">CCTV Installation</option>
+          <option value="Access Control">Access Control</option>
+          <option value="Burglar Alarms">Burglar Alarms</option>
+          <option value="Electric Fencing">Electric Fencing</option>
+          <option value="GSM / VHF Systems">GSM / VHF Systems</option>
+          <option value="Solar Solutions">Solar Solutions</option>
+          <option value="Power Backup">Power Backup</option>
+          <option value="Web Development">Web Development</option>
+          <option value="General Inquiry">General Consultation / Other</option>
+        </select>
+
+        <textarea name="message" rows="4" placeholder="Describe your project or location..." required></textarea>
         <button type="submit" class="btn">Send Message</button>
       </form>
 
       <p style="margin-top: 20px;">
-        <a class="btn btn-dark" href="https://github.com" target="_blank">My GitHub Profile</a>
+        <a class="btn btn-dark" href="https://github.com" target="_blank">GitHub Profile</a>
       </p>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 Wilfred Mutuma &bull; Smartex All Access Infrastructure &bull; Nairobi, Kenya</p>
+    <p>&copy; 2026 Wilfred Mutuma &bull; Smartex All Access &bull; Nairobi, Kenya</p>
   </footer>
 
 </body>
