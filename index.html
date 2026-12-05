@@ -1,96 +1,114 @@
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-```
-<title>Wilfred Mutuma | Electrical Engineer & Web Developer</title>
-```
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilfred Mutuma | Smartex All Access Infrastructure</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 900px; margin: 0 auto; padding: 20px; background: #f1f5f9; color: #1e293b; }
+    header { background: linear-gradient(135deg, #0f172a, #1e3a8a); color: #fff; padding: 50px 25px; border-radius: 12px; text-align: center; margin-bottom: 30px; }
+    header h1 { margin: 0; font-size: 2.2rem; }
+    .role { color: #93c5fd; font-size: 1.15rem; margin: 8px 0; font-weight: 500; }
+    .company { background: rgba(255,255,255,0.12); display: inline-block; padding: 6px 16px; border-radius: 20px; font-weight: 600; margin-top: 8px; }
+    section { background: #fff; padding: 25px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+    h2 { color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px; margin-top: 0; }
+    .grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .grid li { background: #f8fafc; border-left: 4px solid #2563eb; padding: 12px 16px; border-radius: 6px; font-weight: 500; }
+    .project-card { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 5px solid #0f172a; padding: 20px; border-radius: 8px; }
+    .project-card h3 { margin: 0 0 6px 0; color: #0f172a; }
+    .project-meta { font-size: 0.9rem; color: #2563eb; font-weight: 600; margin-bottom: 10px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; list-style: none; }
+    .tags li { background: #e0f2fe; color: #0369a1; padding: 6px 14px; border-radius: 20px; font-size: 0.95rem; font-weight: 600; }
+    .whatsapp-badge { display: inline-block; background: #dcfce7; color: #166534; border: 1px solid #86efac; padding: 10px 18px; border-radius: 6px; font-weight: 600; margin: 6px 10px 15px 0; }
+    .btn { display: inline-block; background: #2563eb; color: #fff; text-decoration: none; padding: 10px 20px; border-radius: 6px; font-weight: 600; margin: 6px 10px 0 0; border: none; cursor: pointer; font-size: 1rem; }
+    .btn:hover { background: #1d4ed8; }
+    .btn-dark { background: #0f172a; }
+    .btn-dark:hover { background: #334155; }
+    form { display: grid; gap: 12px; margin-top: 15px; }
+    input, textarea { width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-family: inherit; font-size: 1rem; }
+    input:focus, textarea:focus { outline: none; border-color: #2563eb; }
+    footer { text-align: center; color: #64748b; font-size: 0.9rem; margin-top: 30px; }
+  </style>
 </head>
-
 <body>
 
-```
-<header>
+  <header>
     <h1>Wilfred Mutuma</h1>
-    <p>Electrical Engineer | Beginner Web Developer</p>
-</header>
+    <p class="role">Security and Power Systems Specialist &amp; Web Developer</p>
+    <div class="company">Founder, Smartex All Access Infrastructure</div>
+  </header>
 
-<main>
-
+  <main>
     <section>
-        <h2>About Me</h2>
-
-        <p>
-            I am an Electrical Engineer with experience in installations,
-            repairs, maintenance, consultation and supplies.
-        </p>
-
-        <p>
-            My technical experience includes CCTV cameras, access control,
-            burglar alarm systems, electric fencing, GSM/VHF transmission,
-            solar systems, power backup and other electrical services.
-        </p>
-
-        <p>
-            I am currently learning Web Development and building my skills
-            in HTML, CSS, JavaScript, Git and GitHub.
-        </p>
+      <h2>About Me</h2>
+      <p>I am an Electrical Engineer and Security &amp; Power Systems Specialist with hands-on experience in technical installations, repairs, maintenance, consultation, and equipment supplies.</p>
+      <p>I am also building modern web applications using React, JavaScript, HTML, CSS, Git, and GitHub.</p>
     </section>
 
     <section>
-        <h2>My Technical Areas</h2>
-
-        <ul>
-            <li>CCTV Systems</li>
-            <li>Access Control</li>
-            <li>Burglar Alarm Systems</li>
-            <li>Electric Fencing</li>
-            <li>GSM / VHF Transmission</li>
-            <li>Solar Power Systems</li>
-            <li>Power Backup Systems</li>
-            <li>Electrical Installations and Maintenance</li>
-            <li>Web Development</li>
-        </ul>
+      <h2>Technical Skills &amp; Services</h2>
+      <ul class="grid">
+        <li>Electrical Engineering</li>
+        <li>CCTV Camera Installation</li>
+        <li>Access Control</li>
+        <li>Burglar Alarm Systems</li>
+        <li>Electric Fencing</li>
+        <li>GSM / VHF Transmission</li>
+        <li>Solar Systems</li>
+        <li>Power Backup Systems</li>
+        <li>Web Development</li>
+      </ul>
     </section>
 
     <section>
-        <h2>My Web Development Journey</h2>
-
-        <p>
-            I am a beginner web developer participating in the
-            IYF Weekend Academy Season 12.
-        </p>
-
-        <p>
-            I am currently learning how to build websites and practical
-            technology solutions using modern web development tools.
-        </p>
+      <h2>Featured Software Project</h2>
+      <div class="project-card">
+        <h3>CommunityHub — React Web Application</h3>
+        <div class="project-meta">Assistant Team Lead &bull; IYF Weekend Academy (Season 12)</div>
+        <p>A responsive React community platform featuring post creation, API data fetching, custom React hooks, React Router navigation, and persistent local storage.</p>
+        <a class="btn btn-dark" href="https://github.com" target="_blank">View Source Code (GitHub)</a>
+        <a class="btn" href="https://vercel.app" target="_blank">Live App Demo</a>
+      </div>
     </section>
 
     <section>
-        <h2>GitHub</h2>
-
-        <p>
-            Visit my GitHub profile:
-        </p>
-
-        <a href="https://github.com/Wilfred-Mutuma">
-            github.com/Wilfred-Mutuma
-        </a>
+      <h2>Nairobi Service Areas</h2>
+      <p>Providing on-site installations, system audits, and maintenance across Nairobi and surrounding areas:</p>
+      <ul class="tags">
+        <li>Nairobi CBD</li>
+        <li>Thika Road (Githurai, Roysambu, Kasarani, Ruiru)</li>
+        <li>Westlands &amp; Parklands</li>
+        <li>Kilimani &amp; Kileleshwa</li>
+        <li>Karen &amp; Lang'ata</li>
+        <li>Industrial Area &amp; Mombasa Road</li>
+        <li>Kiambu Road</li>
+        <li>Eastlands</li>
+      </ul>
     </section>
 
-</main>
+    <section>
+      <h2>Contact &amp; Inquiries</h2>
+      <p>Send a message directly below for site surveys, security installations, power backup systems, or web projects:</p>
+      <span class="whatsapp-badge">WhatsApp: Security and Power Systems Specialist</span>
 
-<footer>
-    <p>&copy; 2026 Wilfred Mutuma</p>
-</footer>
-```
+      <form action="https://formsubmit.co" method="POST">
+        <input type="hidden" name="_subject" value="New Inquiry - Smartex All Access Website">
+        <input type="text" name="name" placeholder="Your Name or Company" required>
+        <input type="email" name="email" placeholder="Your Email Address" required>
+        <textarea name="message" rows="4" placeholder="How can I help you? (e.g., CCTV installation, solar backup, web development)" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+
+      <p style="margin-top: 20px;">
+        <a class="btn btn-dark" href="https://github.com" target="_blank">My GitHub Profile</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Wilfred Mutuma &bull; Smartex All Access Infrastructure &bull; Nairobi, Kenya</p>
+  </footer>
 
 </body>
-
 </html>
