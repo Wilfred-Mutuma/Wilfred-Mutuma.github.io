@@ -1,56 +1,62 @@
-👋 Hi, I'm Wilfred!
-🌱 Beginner Web Developer
+# Hi, I'm Wilfred Mutuma 👋
 
-I'm a beginner web developer passionate about learning how websites work and building simple, responsive, and user-friendly web experiences.
+**Security and Power Systems Specialist & Web Developer**  
+**Founder, Smartex All Access Infrastructure** | 📍 Nairobi, Kenya
 
-I'm currently focused on improving my skills, exploring new technologies, and turning ideas into real projects.
+[![Portfolio Website](https://shields.io)](https://github.io)
+[![Email](https://shields.io)](mailto:wilfredmtm@gmail.com)
 
-🚀 About Me
+---
 
-🌱 Currently learning Web Development
-💻 Working with HTML, CSS & JavaScript
-🎨 Interested in UI/UX and responsive design
-🔭 Currently building small projects to improve my skills
-📚 Always learning something new
-🎯 Goal: Become a professional web developer
-🛠️ Skills & Technologies
+## 🛠️ About Me
 
+I am an **Electrical Engineer** and **Security & Power Systems Specialist** with hands-on experience in technical installations, repairs, maintenance, consultations, and equipment supplies across Nairobi. 
 
-📂 Projects
+I am also building modern web applications—combining my field engineering background with software development to create practical technology solutions.
 
-I'm currently building projects as I learn and improve my development skills.
+---
 
-Some of the projects I'm working towards include:
+## ⚡ Technical Skills & Services
 
-🌐 Personal Portfolio Website
-📝 Simple To-Do List
-🧮 JavaScript Calculator
-🎨 Responsive Landing Pages
-📱 Mobile-Friendly Websites
-📈 My Learning Journey
+- **Electrical Engineering** — Installations, diagnostics, and maintenance
+- **CCTV Camera Installation** — Surveillance design and setup
+- **Access Control** — Biometric and smart entry systems
+- **Burglar Alarm Systems** — Intrusion detection and alerts
+- **Electric Fencing** — Perimeter security installations
+- **GSM / VHF Transmission** — Communication and signal systems
+- **Solar Systems** — Off-grid and hybrid solar solutions
+- **Power Backup Systems** — Inverters, UPS, and battery banks
+- **Web Development** — Responsive websites and React applications
 
-I'm at the beginning of my web development journey, and I'm focused on learning by building.
+---
 
-Learn → Build → Break → Fix → Improve 🚀
+## 💻 Tech Stack
 
-Every project helps me understand something new and become a better developer.
+![React](https://shields.io)
+![JavaScript](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![Tailwind CSS](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
 
-🎯 2026 Goals
+---
 
-Improve my HTML & CSS skills
+## 🚀 Featured Project
 
-Become comfortable with JavaScript
+### [CommunityHub — React Web Application](https://github.com)
+*Assistant Team Lead • IYF Weekend Academy (Season 12)*
 
-Build my personal portfolio
+- Built a responsive community web application with post creation, search, and interactive UI components.
+- Implemented React Router navigation, custom hooks, REST API integration, and `localStorage` persistence.
+- 🔗 **[Live Demo](https://vercel.app)** | 📂 **[Source Code](https://github.com)**
 
-Learn Git & GitHub
+---
 
-Build and publish more projects
+## 📍 Nairobi Service Areas & Contact
 
-Learn a frontend framework
+Serving **Nairobi CBD, Thika Road (Githurai, Roysambu, Kasarani, Ruiru), Westlands, Kilimani, Karen, Industrial Area, Kiambu Road, and Eastlands**.
 
-Contribute to open-source projects
-
-📫 Let's Connect
-
-I'm always interested in connecting with other
+- 🌐 **Website:** [wilfred-mutuma.github.io](https://github.io)
+- 💬 **WhatsApp:** Security and Power Systems Specialist *(phone number hidden for privacy)*
+- 📧 **Email:** [wilfredmtm@gmail.com](mailto:wilfredmtm@gmail.com)
